@@ -1,3 +1,5 @@
 - [[librats]]：一款高性能、轻量级的点对点网络库，支持 C++、C、Node.js、Java、Python、Rust、React Native、Android 和 iOS
 - [[fmt]]：c++输出格式化库
 - [[spdlog]]：高性能日志库
+- [[libev]]：高性能、纯 C 事件循环库，小而快，支持 epoll/kqueue 等，提供 io/timer/periodic/async 等 watcher
+- [[libevent]]：事件通知库，生态完整，含 bufferevent、异步 DNS、HTTP、RPC 等组件，跨平台成熟
