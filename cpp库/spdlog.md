@@ -93,3 +93,8 @@ spdlog 的 `{}` 格式化完全基于 fmt：日志消息里的格式串与 fmt �
 
 - spdlog GitHub 仓库与 README（2026-12-15 查阅）：<https://github.com/gabime/spdlog>
 - spdlog 文档：<https://spdlog.docsforge.com/>
+
+## 许可证
+
+- **MIT**（注意：bundled 的个别头文件如 `mpmc_bounded_q.h`、`format.h` 带有各自的许可声明，商用分发时应核对 LICENSE）。
+- 依据：spdlog 官方仓库 LICENSE <https://github.com/gabime/spdlog>（2026-12-16 查阅）。

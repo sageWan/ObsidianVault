@@ -128,3 +128,8 @@ libev 本身是 C 库，但头文件支持 C++（用 `throw()` 异常规范）�
 - ev(3) manpage（libev 4.33，2025-01 查阅）：<https://manpages.debian.org/trixie/libev-dev/ev.3.en.html>（查阅日期 2026-12-15）
 - 官方 ev.pod 文档：<http://pod.tst.eu/http://cvs.schmorp.de/libev/ev.pod>
 - 官方性能 benchmark：<http://libev.schmorp.de/bench.html>
+
+## 许可证
+
+- **BSD-2-Clause 或 GPL-2+**（双许可，可任选其一）。
+- 依据：libev Debian 打包版权说明 <https://sources.debian.org/src/libev/1:4.25-1/debian/copyright/>（2026-12-16 查阅）。

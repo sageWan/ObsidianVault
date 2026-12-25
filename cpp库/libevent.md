@@ -113,3 +113,8 @@ libevent 内部事件机制与对外 API 完全解耦，升级底层无需改应
 - event2/event.h API 参考：<https://libevent.org/doc/event_8h.html>
 - event2/bufferevent.h：<https://libevent.org/doc/bufferevent_8h.html>
 - event2/http.h：<https://libevent.org/doc/http_8h.html>
+
+## 许可证
+
+- **BSD-3-Clause**（3 条款 BSD / modified BSD）。
+- 依据：libevent 官网 <https://libevent.org/> "released under a 3-clause BSD license" 及仓库 LICENSE（2026-12-16 查阅）。

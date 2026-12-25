@@ -90,3 +90,8 @@ C++ 核心用法类似：构造 node → 注册 handler → `enable_*` → `star
 - librats 官网：<https://librats.com>
 - GitHub 仓库 README（2026-12-15 查阅）：<https://github.com/librats/librats>
 - Python 绑定文档（PyPI，v3.0.7，2026-12-15 查阅）：<https://pypi.org/project/librats/>
+
+## 许可证
+
+- **MIT**。
+- 依据：librats 官方仓库 LICENSE <https://github.com/librats/librats/blob/master/LICENSE>、PyPI 项目页（2026-12-16 查阅）。

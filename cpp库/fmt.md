@@ -78,3 +78,8 @@ fmt::print("{}", Point{1, 2});   // "(1, 2)"
 
 - fmt 官方 API 文档（latest，2026-12-15 查阅）：<https://fmt.dev/latest/api/>
 - fmt GitHub 仓库：<https://github.com/fmtlib/fmt>
+
+## 许可证
+
+- **MIT**（permissive MIT license；文档部分采用 Python Software Foundation license，仅分发文档时适用）。
+- 依据：fmt 官方仓库 README <https://github.com/fmtlib/fmt>（2026-12-16 查阅）。
